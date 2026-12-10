@@ -34,6 +34,7 @@ h2{font-size:clamp(42px,5vw,74px);line-height:1.05}h2 span{color:#648250}
 .feature p:not(.label,.receiptfoot){max-width:48ch}
 .receipt{border:1px solid #5a7160;padding:22px 26px;border-radius:3px}.measure{justify-content:space-between;border-bottom:1px solid #546c5b;padding:8px 0;gap:16px}.measure strong{font:normal clamp(46px,5vw,68px) Georgia;color:var(--gold)}.measure span{font-size:15px}.receiptfoot{margin-top:16px;letter-spacing:.04em}
 details{margin-top:18px}summary{cursor:pointer;text-decoration:underline;text-underline-offset:4px}details p{margin-top:10px}
+.project-group+.project-group{margin-top:58px}.grouphead{border-top:2px solid var(--ink);padding-top:17px;margin-bottom:23px}.grouphead h3{font:400 clamp(30px,3vw,45px)/1.08 Georgia,"Times New Roman",serif;letter-spacing:-.055em;margin:9px 0 5px}.grouphead p:last-child{color:var(--muted);font-size:15px}
 .twocol{grid-template-columns:1fr 1fr;gap:32px;margin-top:32px}
 .project,.entry{border-top:1px solid #b8c2af;padding:24px 0 0}
 .project h3,.entry h3{font-size:clamp(22px,2.2vw,32px);line-height:1.16;letter-spacing:-.045em;margin:12px 0}.project p,.entry p:not(.label){color:var(--muted)}
