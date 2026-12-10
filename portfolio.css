@@ -24,7 +24,7 @@ h1 em{color:#416347;font-weight:400}
 .actions{margin-top:28px;flex-wrap:wrap;gap:20px}
 .button{padding:13px 19px;background:var(--ink);color:#fff;border-radius:4px}.button:hover{background:#355641}
 .signal{position:relative;isolation:isolate;aspect-ratio:1.25;background-color:#142e27;background-image:radial-gradient(#42604c 1px,transparent 1px);background-size:16px 16px;border-radius:5px;overflow:hidden;color:#dceac7}
-.figurehead,figcaption{position:absolute;left:5%;right:5%;justify-content:space-between;z-index:1;font-size:10px}
+.figurehead,figcaption{position:absolute;left:5%;right:5%;justify-content:space-between;z-index:1;font-size:11px}
 .figurehead{top:5%;border-bottom:1px solid #516854;padding-bottom:10px}figcaption{bottom:5%;border-top:1px solid #516854;padding-top:10px}
 canvas{width:100%;height:100%;display:block}
 .work{background:#e9eddf;padding:60px 0}.sectionhead{justify-content:space-between;gap:12px;margin-bottom:30px}
