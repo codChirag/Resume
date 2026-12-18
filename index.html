@@ -2,44 +2,286 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f2e9">
-  <title>Chirag Puthran | Data Engineer</title>
-  <meta name="description" content="Chirag Puthran, Mumbai-based data engineer. Explore AWS and Databricks ETL, Delta Lake projects, transaction reporting, and a deployed rider-driver platform prototype.">
-  <link rel="stylesheet" href="portfolio.css">
-  <script src="flow.js" defer></script>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#070a10">
+  <title>Chirag Puthran | Data Engineer &amp; Developer</title>
+  <meta name="description" content="Chirag Puthran, a data engineer in Mumbai building AWS lakehouses, PySpark pipelines and interactive tools like QueryDeck. Explore the code, demos and project results.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070a10'/%3E%3Cpath d='M6 8l8 8-8 8m10 0h10' stroke='%234af5c8' fill='none' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..800&amp;family=IBM+Plex+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500..700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio.css?v=3">
+  <script src="flow.js?v=3" defer></script>
 </head>
 <body id="home">
-<a class="skip" href="#about">Skip to content</a>
-<header class="wrap"><a class="brand" href="#home"><b aria-hidden="true">CP</b> Chirag Puthran</a>
-<nav aria-label="Main navigation"><a href="#projects">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></header>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+  <symbol id="icon-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.58.1.8-.25.8-.56v-2.17c-3.25.7-3.94-1.39-3.94-1.39-.53-1.36-1.3-1.72-1.3-1.72-1.06-.72.08-.71.08-.71 1.18.08 1.8 1.2 1.8 1.2 1.05 1.8 2.74 1.28 3.41.98.11-.76.42-1.28.76-1.58-2.6-.29-5.33-1.29-5.33-5.78 0-1.28.46-2.32 1.21-3.14-.12-.3-.52-1.49.12-3.1 0 0 .99-.32 3.23 1.2a11.16 11.16 0 0 1 5.87 0c2.24-1.52 3.22-1.2 3.22-1.2.65 1.61.25 2.8.13 3.1a4.53 4.53 0 0 1 1.21 3.14c0 4.5-2.74 5.48-5.35 5.77.43.37.8 1.08.8 2.17v3.23c0 .31.22.67.81.55A11.7 11.7 0 0 0 12 .6Z"/></symbol>
+  <symbol id="icon-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1.5h18A1.5 1.5 0 0 1 22.5 3v18a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 21V3A1.5 1.5 0 0 1 3 1.5ZM5 9v10h3.1V9zm1.55-5a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 1 0 0-3.6ZM10 9v10h3.1v-4.98c0-2.81 3.4-3.04 3.4-.1V19h3.1v-5.9c0-4.97-5-5.03-6.5-2.79V9z"/></symbol>
+  <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
+  <symbol id="icon-folder" viewBox="0 0 24 24"><path d="M2 6a2 2 0 0 1 2-2h5l2.6 3H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zM2 10h20"/></symbol>
+  <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="icon-terminal" viewBox="0 0 24 24"><path d="m4 5 7 7-7 7m8 0h8" stroke-width="2.4"/></symbol>
+  <symbol id="icon-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 3l-4 18"/></symbol>
+  <symbol id="icon-visual" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9" transform="rotate(40 12 12)"/><path d="M5 6q1 7 14 12"/></symbol>
+  <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3"/></symbol>
+  <symbol id="icon-play" viewBox="0 0 24 24"><path d="M6 4v16l14-8z" fill="currentColor"/></symbol>
+  <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4q0-1-2-1H5Q3 3 3 5v9q0 2 2 2h1"/></symbol>
+  <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="icon-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+  <symbol id="icon-layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+  <symbol id="icon-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="9" ry="3.5"/><path d="M3 5.5v13c0 4.6 18 4.6 18 0v-13M3 12c0 4.6 18 4.6 18 0"/></symbol>
+  <symbol id="icon-spark" viewBox="0 0 24 24"><path d="M12 2q1 9 10 10-9 1-10 10-1-9-10-10Q11 11 12 2Z"/></symbol>
+  <symbol id="icon-bars" viewBox="0 0 24 24"><rect x="3" y="12" width="4" height="9" rx="1"/><rect x="10" y="3" width="4" height="18" rx="1"/><rect x="17" y="7" width="4" height="14" rx="1"/></symbol>
+  <symbol id="icon-box" viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7L12 2ZM3 7l9 5 9-5M12 12v10"/></symbol>
+  <symbol id="icon-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></symbol>
+  <symbol id="icon-file" viewBox="0 0 24 24"><path d="M4 4a2 2 0 0 1 2-2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2ZM14 2v6h6M8 13h8M8 17h6"/></symbol>
+  <symbol id="icon-route" viewBox="0 0 24 24"><circle cx="5" cy="6" r="3"/><circle cx="19" cy="18" r="3"/><path d="M9 6h8q5 0 5 3t-5 3H7q-5 0-5 3t5 3h8"/></symbol>
+  <symbol id="icon-pipeline" viewBox="0 0 24 24"><path d="M2 3h20l-7.5 9v7l-5 2v-9Z"/></symbol>
+  <symbol id="icon-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+  <symbol id="icon-book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
+  <symbol id="icon-refresh" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/></symbol>
+  <symbol id="icon-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+</svg>
+<a href="#about" class="skip">Skip to content</a>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="#home" aria-label="Chirag Puthran home"><svg width="35" height="32" aria-hidden="true" viewBox="0 0 36 30"><path d="m10 7-8 8 8 8M26 7l8 8-8 8M22 3l-8 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.1"/></svg>chirag<span>.py</span></a>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="right">
+      <a class="social" aria-label="GitHub profile" href="https://github.com/codChirag"><svg class="i github" aria-hidden="true"><use href="#icon-github"/></svg></a>
+      <a class="social" aria-label="LinkedIn profile" href="https://www.linkedin.com/in/chirag-puthran-9889682a6/"><svg class="i linkedin" aria-hidden="true"><use href="#icon-linkedin"/></svg></a>
+      <a class="btn resume" href="./chiragresume.pdf" download="Chirag_Puthran_Resume.pdf"><svg class="i download" aria-hidden="true"><use href="#icon-download"/></svg> Resume</a>
+      <button class="menu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Navigation menu"><svg class="i menu" aria-hidden="true"><use href="#icon-menu"/></svg><svg class="i close" aria-hidden="true"><use href="#icon-close"/></svg></button>
+    </div>
+  </div>
+</header>
 <main>
-<section class="hero wrap" id="about">
-  <div class="intro"><p class="label"><span class="dot"></span> Data engineer · Mumbai, India</p>
-  <h1>Chirag<br><em>Puthran.</em></h1>
-  <p class="lead">I build data pipelines that turn raw transactions and API feeds into tables people can use.</p>
-  <div class="actions"><a class="button" href="#projects">Explore my work ↓</a><a class="textlink" href="./chiragresume.pdf" download="Chirag_Puthran_Resume.pdf">Resume PDF ↓</a></div></div>
-  <figure class="signal"><div class="figurehead"><span>Data flow study</span><span>FIG. 01</span></div><canvas id="flow" aria-hidden="true"></canvas><figcaption><span>Raw input</span><span>Transformation</span><span>Curated output</span></figcaption></figure>
-</section>
-<section id="projects" class="work"><div class="wrap">
-  <div class="sectionhead"><h2>Selected work<span>.</span></h2><span class="label">Engineering portfolio</span></div>
-  <div class="project-group"><div class="grouphead"><p class="label"><strong>Professional projects</strong></p><h3>Production data engineering</h3><p>Work delivered in professional roles, ordered first for recruiter review.</p></div>
-    <div class="twocol"><article class="project"><p class="label"><strong>Innatus IT Solutions · Nov 2025 – present</strong></p><h3>Data lakehouse with ETL</h3><p>Architected raw, curated, and analytics zones on AWS S3 with Delta Lake and PySpark ETL, using partitioning and caching for efficient processing.</p><p class="small">Glue workflows and triggers automate the stages. Athena and Redshift Spectrum query analytics-ready data with cost-aware schema choices.</p><a class="textlink" href="https://github.com/codChirag/ecommerce-lakehouse/tree/main/aws-lakehouse-optimization">Explore the AWS implementation ↗</a></article>
-    <article class="project"><p class="label"><strong>UnifyCX · Professional work</strong></p><h3>Transaction reporting</h3><p>Transformed customer transaction files from S3 with PySpark and loaded curated records into MySQL on Amazon RDS for business reporting.</p><details><summary>My contribution</summary><p>Implemented transformation rules and data quality checks, tuned processing jobs, documented the workflow, and helped the team diagnose processing issues.</p></details></article></div>
-  </div>
-  <div class="project-group"><div class="grouphead"><p class="label"><strong>Independent and training projects</strong></p><h3>Applied learning and product builds</h3><p>Projects completed through Browse Jobs training, college work, and independent development.</p></div>
-    <article class="feature"><div><p class="label"><strong>Browse Jobs training project · AWS + Databricks</strong></p><h3>File-triggered<br>ETL pipeline</h3><p>A scheduled Lambda function lands API responses in S3. A new file starts a Databricks job that cleans repeated records and writes the result as Parquet.</p>
-    <details><summary>Inspect the verification</summary><p>I removed the previous Parquet output and ran ingestion again. Databricks recorded a file-arrival trigger, regenerated the output, and I read back 10 records with unique IDs.</p></details></div>
-    <div class="receipt"><p class="label">Pipeline run / validation</p><div class="measure"><strong>40</strong><span>Raw JSON records</span></div><div class="measure"><strong>10</strong><span>Unique output records</span></div><p class="receiptfoot">S3 → Databricks → Parquet</p></div></article>
-    <div class="twocol"><article class="project"><p class="label"><strong>Browse Jobs training project · 2026</strong></p><h3>E-commerce lakehouse</h3><p>Built a complete PySpark and Delta Lake pipeline that moves synthetic daily CSV drops through bronze, silver, and gold layers with MinIO or AWS S3-compatible paths.</p><p class="small">Includes typed and deduplicated silver tables, reporting facts and dimensions, Airflow orchestration, a quality gate, Athena SQL, tests, and GitHub Actions CI.</p><a class="textlink" href="https://github.com/codChirag/ecommerce-lakehouse">Explore the repository ↗</a></article>
-    <article class="project"><p class="label"><strong>College / independent project · 2026</strong></p><h3>RideVista ride-hailing platform</h3><p>Built and deployed a responsive ride-hailing prototype with Google Maps support, multi-vehicle pricing, separate rider and driver shells, role-based login/logout, and a complete request → accept → arrive → complete workflow.</p><p class="small">JavaScript, Google Maps JavaScript API, Leaflet fallback, PHP foundation, responsive UI, browser persistence, GitHub Actions, and GitHub Pages deployment. The static demo synchronizes rider and driver state across tabs; the PHP/MySQL path is ready for shared production state.</p><a class="textlink" href="https://codchirag.github.io/RideVista/">Live demo ↗</a> <a class="textlink" href="https://github.com/codChirag/RideVista">GitHub repository ↗</a></article></div>
-  </div>
-</div></section>
-<section id="experience" class="wrap history"><div><p class="label">Background</p><h2>Experience<br>&amp; training<span>.</span></h2></div><div>
-<div class="entry"><p class="label">Nov 2025 – present · Innatus IT Solutions</p><h3>Associate Data Engineer</h3><p>Layered AWS lakehouse architecture, PySpark ETL optimization, Glue workflows, Athena, and Redshift Spectrum.</p></div>
-<div class="entry"><p class="label">2026 – present · Browse Jobs</p><h3>Data Engineering with Python</h3><p>Training in PySpark, SQL, Pandas, Airflow, AWS and Databricks.</p></div>
-<div class="entry"><p class="label">Sep 2024 – Oct 2025 · UnifyCX</p><h3>Junior Associate, Tech Operations</h3><p>Customer transaction ETL, data quality and troubleshooting.</p></div>
-<div class="entry"><p class="label">2024 · Kundapura</p><h3>Bachelor of Computer Applications</h3><p>Dr. B. B. Hegde First Grade College · CGPA 8.5</p></div></div></section>
+  <section class="hero" id="about" aria-label="Introduction">
+    <div class="grid" aria-hidden="true"></div><div class="stars" aria-hidden="true"></div>
+    <div class="hero-inner wrap">
+      <div class="intro">
+        <div class="role"><svg class="i terminal" aria-hidden="true"><use href="#icon-terminal"/></svg> Data Engineer</div>
+        <h1>Chirag<br>Puthran<span class="cursor" aria-hidden="true">_</span></h1>
+        <p>I build data pipelines on AWS and Databricks, and tools like <a href="#querydeck">QueryDeck</a> for data engineers.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects"><svg class="i folder" aria-hidden="true"><use href="#icon-folder"/></svg> View projects</a>
+          <a class="btn" href="#contact"><svg class="i mail" aria-hidden="true"><use href="#icon-mail"/></svg> Get in touch</a>
+        </div>
+      </div>
+      <div class="visual" id="visual">
+        <div class="background-code" aria-hidden="true">
+          <pre><b>from</b> pyspark.sql <b>import</b> functions <b>as</b> F
+<b>from</b> pyspark.sql <b>import</b> Window
+
+window = Window.partitionBy(<i>"id"</i>)
+batch = spark.read.json(raw_path)</pre>
+          <pre>orders.filter(F.col(<i>"amount"</i>) &gt; 0)
+      .groupBy(<i>"city"</i>)
+      .agg(F.sum(<i>"amount"</i>))
+      .write.parquet(output)</pre>
+          <pre><b>SELECT</b> event_date, COUNT(*)
+<b>FROM</b> silver.orders
+<b>GROUP BY</b> event_date</pre>
+        </div>
+        <div class="scene" id="scene">
+          <canvas id="flow" aria-label="A rotating three-dimensional knot of data points in mint, cyan and violet."></canvas>
+          <span class="cross c1" aria-hidden="true"></span><span class="cross c2" aria-hidden="true"></span>
+          <span class="cross c3" aria-hidden="true"></span><span class="cross c4" aria-hidden="true"></span>
+        </div>
+        <div class="snippet" id="snippet" hidden>
+          <div class="editor-head"><span><svg class="i code" aria-hidden="true"><use href="#icon-code"/></svg> pipeline.py</span><button type="button" class="copy" id="copy-code" aria-label="Copy PySpark code"><svg class="i copy" aria-hidden="true"><use href="#icon-copy"/></svg> <span>Copy</span></button></div>
+          <pre tabindex="0" aria-label="Example of a PySpark transformation"><code id="sample-code"><span><b>from</b> pyspark.sql <b>import</b> functions <b>as</b> F</span>
+<span></span>
+<span><b>def</b> <em>clean_users</em>(spark, source, output):</span>
+<span>    raw = spark.read.<em>json</em>(source)</span>
+<span></span>
+<span>    users = (raw</span>
+<span>        .<em>dropna</em>(subset=[<i>"id"</i>])</span>
+<span>        .<em>dropDuplicates</em>([<i>"id"</i>])</span>
+<span>        .<em>withColumn</em>(<i>"upper_name"</i>,</span>
+<span>                    F.<em>upper</em>(<i>"name"</i>)))</span>
+<span></span>
+<span>    users.write.<em>parquet</em>(output)</span></code></pre>
+          <div class="editor-foot">PySpark <span>JSON / Parquet</span></div>
+        </div>
+        <div class="scene-controls" role="group" aria-label="Hero display" hidden>
+          <button id="visual-mode" aria-pressed="true" aria-controls="scene"><svg class="i visual" aria-hidden="true"><use href="#icon-visual"/></svg> Visual</button>
+          <button id="code-mode" aria-pressed="false" aria-controls="snippet"><svg class="i code" aria-hidden="true"><use href="#icon-code"/></svg> Code</button>
+          <button id="pause" aria-label="Pause animation" title="Pause animation"><svg class="i pause" aria-hidden="true"><use href="#icon-pause"/></svg><svg class="i play" aria-hidden="true"><use href="#icon-play"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack" class="stack" aria-label="Technology stack">
+    <div class="wrap">
+      <h2>Tech stack</h2>
+      <ul>
+        <li><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path fill="#5296d2" d="M16 2Q9 2 9 6v3h8v1H7Q2 10 2 17q0 6 4 6h2v-4q0-4 4-4h8q4 0 4-4V6q0-4-8-4"/><path fill="#ffd453" transform="rotate(180 16 16)" d="M16 2Q9 2 9 6v3h8v1H7Q2 10 2 17q0 6 4 6h2v-4q0-4 4-4h8q4 0 4-4V6q0-4-8-4"/><g fill="#0a1019"><circle cx="13" cy="6" r="1.45"/><circle cx="19" cy="26" r="1.45"/></g></svg>Python</li>
+        <li><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><g stroke="#69aeff" stroke-width="2.3" fill="none"><ellipse cx="16" cy="7" rx="11" ry="4.3"/><path d="M5 7v18c0 5.6 22 5.6 22 0V7M5 16c0 5.6 22 5.6 22 0"/></g></svg>SQL</li>
+        <li><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M1 22 12 14 6 10 15 10 20 1 22 11 31 14 23 18 22 29 15 21 2 28 13 17 17 17 20 22 20 16 25 14 20 13 19 8 17 13 13 13 16 15Z" fill="#ff792d"/></svg>PySpark</li>
+        <li><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><text x="0" y="19" font-family="Arial,sans-serif" font-size="19" font-weight="500" fill="#e0e8ef" letter-spacing="-1">aws</text><path d="M2 22q13 8 25 0m-3-1 5-.5-1 4" stroke="#ff9600" stroke-linecap="round" fill="none" stroke-width="1.9"/></svg>AWS</li>
+        <li><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 9l13-6 13 6-13 6zM3 14v3l13 6 13-6v-3M3 21v2l13 6 13-6v-2" stroke="#ff593f" fill="none" stroke-width="2.4"/></svg>Databricks</li>
+        <li><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path transform="rotate(0 16 16)" fill="#fa4160" d="M16 16 2 4Q11 1 19 5Z"/><path transform="rotate(90 16 16)" fill="#43c8ff" d="M16 16 2 4Q11 1 19 5Z"/><path transform="rotate(180 16 16)" fill="#14c692" d="M16 16 2 4Q11 1 19 5Z"/><path transform="rotate(270 16 16)" fill="#2d86e5" d="M16 16 2 4Q11 1 19 5Z"/><circle cx="16" cy="16" r="2" fill="#fff"/></svg>Airflow</li>
+        <li><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="3" width="26" height="26" fill="#f6d947" rx="3"/><text x="9" y="25" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#141414">JS</text></svg>JavaScript</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap block" id="work">
+    <div class="section-title"><h2>Professional work</h2></div>
+    <div class="work-grid">
+      <article class="work-card lake">
+        <div class="work-content">
+          <strong class="source">Innatus IT Solutions</strong>
+          <h3>AWS data lakehouse</h3>
+          <p>I designed three S3 layers for raw events, curated Delta tables and reporting data. I partitioned the data by date and cached the PySpark results that multiple outputs shared.</p>
+        </div>
+        <div class="diagram" role="img" aria-label="S3 inputs flow through AWS Glue to Delta Lake tables and then to Athena reports">
+          <span><svg class="i box" aria-hidden="true"><use href="#icon-box"/></svg>S3</span><i></i><span><svg class="i spark" aria-hidden="true"><use href="#icon-spark"/></svg>Glue</span><i></i><span><svg class="i layers" aria-hidden="true"><use href="#icon-layers"/></svg>Delta Lake</span><i></i><span><svg class="i bars" aria-hidden="true"><use href="#icon-bars"/></svg>Athena</span>
+        </div>
+        <div class="work-content bottom">
+          <details><summary>How I optimized the pipeline</summary>
+            <p>Glue workflows coordinate the processing stages. Filtering on the partition date limits the files each job reads. Reusing the curated data avoids repeating transformations when writing tables for Athena and Redshift Spectrum.</p>
+          </details>
+          <a class="inline-link" href="https://github.com/codChirag/ecommerce-lakehouse/tree/main/aws-lakehouse-optimization"><svg class="i github" aria-hidden="true"><use href="#icon-github"/></svg> Reference implementation</a>
+        </div>
+      </article>
+      <article class="work-card reports">
+        <div class="work-content">
+          <strong class="source">UnifyCX</strong>
+          <h3>Transaction reporting</h3>
+          <p>I transformed customer transaction files from S3 with PySpark, checked the records and loaded them into MySQL on Amazon RDS for business reporting.</p>
+        </div>
+        <div class="diagram" role="img" aria-label="S3 files go through PySpark transformations and data checks before they reach Amazon RDS">
+          <span><svg class="i file" aria-hidden="true"><use href="#icon-file"/></svg>S3 files</span><i></i><span><svg class="i activity" aria-hidden="true"><use href="#icon-activity"/></svg>PySpark</span><i></i><span><svg class="i check" aria-hidden="true"><use href="#icon-check"/></svg>Checks</span><i></i><span><svg class="i db" aria-hidden="true"><use href="#icon-db"/></svg>RDS</span>
+        </div>
+        <div class="work-content bottom">
+          <details><summary>What I owned</summary>
+            <p>I implemented transformation rules and data quality checks, tuned processing jobs and documented the workflow. I also helped the team trace processing issues from incoming files to the tables used in reports.</p>
+          </details>
+          <div class="stack-note"><svg class="i code" aria-hidden="true"><use href="#icon-code"/></svg> PySpark · SQL · MySQL</div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap block" id="projects">
+    <div class="section-title"><h2>Projects</h2></div>
+    <div class="explorer">
+      <nav class="files" aria-label="Project explorer">
+        <a href="#querydeck" aria-current="true"><span class="file-icon"><svg class="i layers" aria-hidden="true"><use href="#icon-layers"/></svg></span><span>QueryDeck<small>Independent</small></span></a>
+        <a href="#file-pipeline"><span class="file-icon"><svg class="i pipeline" aria-hidden="true"><use href="#icon-pipeline"/></svg></span><span>File-triggered ETL<small>Browse Jobs</small></span></a>
+        <a href="#ecommerce"><span class="file-icon"><svg class="i db" aria-hidden="true"><use href="#icon-db"/></svg></span><span>E-commerce lakehouse<small>Browse Jobs</small></span></a>
+        <a href="#ridevista"><span class="file-icon"><svg class="i route" aria-hidden="true"><use href="#icon-route"/></svg></span><span>RideVista<small>College project</small></span></a>
+      </nav>
+      <div class="project-column">
+        <article class="project" id="querydeck">
+          <strong class="source">Independent project</strong>
+          <h3>QueryDeck</h3>
+          <p>I built an interview practice app for data engineers. It runs Python and SQL in the browser, checks solutions against test cases and schedules weak topics for another round.</p>
+          <div class="tags"><span>JavaScript</span><span>SQLite</span><span>Pyodide</span><span>Web Workers</span></div>
+          <div class="actions">
+            <a class="btn primary" href="https://codchirag.github.io/QueryDeck/"><svg class="i play" aria-hidden="true"><use href="#icon-play"/></svg> Open QueryDeck</a>
+            <a class="btn" href="https://github.com/codChirag/QueryDeck"><svg class="i github" aria-hidden="true"><use href="#icon-github"/></svg> Source code</a>
+          </div>
+          <div class="demo quiz-demo">
+            <div class="demo-head"><span><svg class="i terminal" aria-hidden="true"><use href="#icon-terminal"/></svg> Try a question</span><span>248 questions · 20 topics</span></div>
+            <div class="demo-inner">
+              <div class="quiz-line"><span id="quiz-tag">SQL</span><span id="quiz-count">Sample 1 of 3</span></div>
+              <p id="question" aria-live="polite">For the scores 90, 90 and 80, what ranks do RANK and DENSE_RANK assign in descending order?</p>
+              <details id="solution"><summary>Reveal answer</summary><p id="answer">RANK gives 1, 1, 3. DENSE_RANK gives 1, 1, 2. Both give equal scores the same position, but only RANK skips the next position after a tie.</p></details>
+              <button class="next" id="next" type="button" hidden><svg class="i refresh" aria-hidden="true"><use href="#icon-refresh"/></svg> Next sample</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" id="file-pipeline">
+          <strong class="source">Browse Jobs · AWS and Databricks training</strong>
+          <h3>File-triggered ETL</h3>
+          <p>I scheduled a Lambda function to land API responses in S3. Each new file starts a Databricks job that removes duplicate records, standardizes names and writes Parquet.</p>
+          <div class="tags"><span>AWS Lambda</span><span>S3</span><span>Databricks</span><span>PySpark</span></div>
+          <div class="demo">
+            <div class="demo-head"><span><svg class="i terminal" aria-hidden="true"><use href="#icon-terminal"/></svg> Validation run</span><span>File arrival trigger</span></div>
+            <div class="demo-inner">
+              <div class="numbers"><div><b>40</b>JSON records</div><div><b>10</b>Unique IDs</div><div><b>10</b>Parquet rows</div></div>
+              <details><summary>How I verified the trigger</summary><p>I removed the previous output, ran ingestion again and checked the job’s run source in Databricks. It showed a file arrival trigger. I read back the regenerated Parquet files and confirmed that all 10 IDs were unique.</p></details>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" id="ecommerce">
+          <strong class="source">Browse Jobs · Data engineering training</strong>
+          <h3>E-commerce lakehouse</h3>
+          <p>I turned synthetic daily CSV files into reporting tables using PySpark, Delta Lake and Airflow. The pipeline supports MinIO locally and AWS S3 in the cloud. GitHub Actions runs the tests.</p>
+          <div class="tags"><span>Delta Lake</span><span>Airflow</span><span>Athena</span><span>Docker</span></div>
+          <div class="actions"><a class="btn primary" href="https://github.com/codChirag/ecommerce-lakehouse"><svg class="i github" aria-hidden="true"><use href="#icon-github"/></svg> Source code</a></div>
+          <div class="demo">
+            <div class="demo-head"><span><svg class="i layers" aria-hidden="true"><use href="#icon-layers"/></svg> Explore the layers</span></div>
+            <div class="demo-inner stages">
+              <details open><summary>Bronze</summary><p>Preserve the incoming records and add audit metadata so each batch can be traced back to its source.</p></details>
+              <details><summary>Silver</summary><p>Convert types and deduplicate records before building the reporting model.</p></details>
+              <details><summary>Gold</summary><p>Build facts, dimensions and aggregates. A quality gate checks the results before publication to reporting users.</p></details>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" id="ridevista">
+          <strong class="source">College project · Independent development</strong>
+          <h3>RideVista</h3>
+          <p>I built a ride-hailing prototype with separate rider and driver views, vehicle-based pricing and route maps. The static demo keeps both views in sync across tabs in the same browser.</p>
+          <div class="tags"><span>JavaScript</span><span>Google Maps</span><span>Leaflet</span><span>GitHub Pages</span></div>
+          <div class="actions">
+            <a class="btn primary" href="https://codchirag.github.io/RideVista/"><svg class="i play" aria-hidden="true"><use href="#icon-play"/></svg> Open RideVista</a>
+            <a class="btn" href="https://github.com/codChirag/RideVista"><svg class="i github" aria-hidden="true"><use href="#icon-github"/></svg> Source code</a>
+          </div>
+          <div class="demo">
+            <div class="demo-head"><span><svg class="i route" aria-hidden="true"><use href="#icon-route"/></svg> Booking flow</span></div>
+            <div class="demo-inner">
+              <div class="diagram" role="img" aria-label="Request, accept, arrive and complete a ride">
+                <span><svg class="i pin" aria-hidden="true"><use href="#icon-pin"/></svg>Request</span><i></i><span><svg class="i check" aria-hidden="true"><use href="#icon-check"/></svg>Accept</span><i></i><span><svg class="i route" aria-hidden="true"><use href="#icon-route"/></svg>Arrive</span><i></i><span><svg class="i activity" aria-hidden="true"><use href="#icon-activity"/></svg>Complete</span>
+              </div>
+              <details><summary>Try both roles</summary><p>Open the demo in two tabs of the same browser. Request a trip as the rider, then switch to the driver view to accept it, mark arrival and complete the trip.</p></details>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap block" id="experience">
+    <div class="section-title"><h2>Experience &amp; education</h2></div>
+    <div class="timeline">
+      <article><time>Nov 2025 – Present</time><div><h3>Associate Data Engineer</h3><strong>Innatus IT Solutions</strong></div><p>Building and optimizing PySpark jobs, Glue workflows and analytical tables on AWS.</p></article>
+      <article><time>2026 – Present</time><div><h3>Data Engineering with Python</h3><strong>Browse Jobs · Training</strong></div><p>Hands-on projects with PySpark, SQL, Pandas, Airflow, AWS and Databricks.</p></article>
+      <article><time>Sep 2024 – Oct 2025</time><div><h3>Junior Associate, Tech Operations</h3><strong>UnifyCX</strong></div><p>Worked on customer transaction ETL, data quality and troubleshooting.</p></article>
+      <article><time>2024</time><div><h3>Bachelor of Computer Applications</h3><strong>Dr. B. B. Hegde First Grade College</strong></div><p>Kundapura, India · CGPA 8.5</p></article>
+    </div>
+  </section>
 </main>
-<footer id="contact"><div class="wrap foot"><div><p class="label">Contact</p><h2>Get in touch<span>.</span></h2><a class="email" href="mailto:chiragputhran2003@gmail.com">chiragputhran2003@gmail.com ↗</a></div><div class="footlinks"><a href="https://github.com/codChirag">GitHub ↗</a><a href="https://www.linkedin.com/in/chirag-puthran-9889682a6/">LinkedIn ↗</a><a href="./chiragresume.pdf" download="Chirag_Puthran_Resume.pdf">Download resume ↓</a></div></div></footer>
-</body></html>
+<footer id="contact">
+  <div class="wrap">
+    <div class="contact-row">
+      <div>
+        <div class="role"><svg class="i pin" aria-hidden="true"><use href="#icon-pin"/></svg> Mumbai, India</div>
+        <h2>Get in touch<span class="cursor" aria-hidden="true">_</span></h2>
+        <div class="email"><a href="mailto:chiragputhran2003@gmail.com">chiragputhran2003@gmail.com</a><button id="copy-email" class="copy" type="button" aria-label="Copy email address" title="Copy email address"><svg class="i copy" aria-hidden="true"><use href="#icon-copy"/></svg></button></div>
+      </div>
+      <div class="links">
+        <a href="https://github.com/codChirag"><svg class="i github" aria-hidden="true"><use href="#icon-github"/></svg> GitHub</a>
+        <a href="https://www.linkedin.com/in/chirag-puthran-9889682a6/"><svg class="i linkedin" aria-hidden="true"><use href="#icon-linkedin"/></svg> LinkedIn</a>
+        <a href="./chiragresume.pdf" download="Chirag_Puthran_Resume.pdf"><svg class="i download" aria-hidden="true"><use href="#icon-download"/></svg> Download resume</a>
+      </div>
+    </div>
+    <div class="footer-line"><span>© 2026 Chirag Puthran</span><a href="#home"><svg class="i terminal" aria-hidden="true"><use href="#icon-terminal"/></svg> Back to top</a></div>
+  </div>
+</footer>
+<div id="notify" role="status"></div>
+</body>
+</html>
