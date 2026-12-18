@@ -366,6 +366,10 @@ footer{background:radial-gradient(ellipse at 20% 100%,#0b403d4a,transparent 60%)
 }
 @media(max-width:390px){
   .wrap{width:calc(100% - 32px)}
+  .top,.right{gap:8px}
+  .brand{font-size:1.07rem}
+  .brand svg{width:24px;margin-right:6px}
+  .right .resume{padding-inline:9px;gap:6px;min-height:38px;font-size:.84rem}
   h1{font-size:min(4.3rem,19vw)}
   .intro .btn{font-size:.86rem;padding-inline:11px}
   .intro p{font-size:1.02rem}
@@ -374,6 +378,17 @@ footer{background:radial-gradient(ellipse at 20% 100%,#0b403d4a,transparent 60%)
   .project .btn{font-size:.83rem;padding-inline:10px}
   .email a{font-size:.91rem}
   .email .copy{padding:3px}
+}
+@media(max-width:425px){
+  .snippet pre{font-size:clamp(.75rem,3.36vw,.82rem);padding-inline:10px}
+  .snippet code>span:before{display:none}
+  .editor-head,.editor-foot{padding-inline:13px}
+}
+@media(max-width:355px){
+  .intro .btn{flex:1;gap:5px;padding-inline:6px;font-size:.82rem}
+  .intro .btn .i{width:15px}
+  .snippet pre{padding-inline:6px}
+  .project .actions .btn{width:100%}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
