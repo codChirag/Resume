@@ -394,3 +394,14 @@ footer{background:radial-gradient(ellipse at 20% 100%,#0b403d4a,transparent 60%)
   html{scroll-behavior:auto}
   a,button,summary{transition:none!important}
 }
+
+
+/* Recruiter-facing evidence stays compact and readable on small screens. */
+.hero-evidence{display:flex;gap:8px;flex-wrap:wrap;list-style:none;padding:0;margin:20px 0 0;color:var(--mint);font:500 .76rem/1.35 var(--mono)}
+.hero-evidence li{padding:7px 10px;border:1px solid #30433e;border-radius:6px;background:#101b1a}
+.section-context{max-width:69ch;margin:-4px 0 24px;color:var(--text);font-size:.98rem}
+.case-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0 18px}
+.case-facts>div{background:#0a1119;border:1px solid var(--line);border-radius:8px;padding:12px 11px;min-width:0;display:flex;flex-direction:column;gap:5px}
+.case-facts b{font:600 1rem/1.2 var(--mono);color:var(--mint);overflow-wrap:anywhere}
+.case-facts span{font-size:.79rem;line-height:1.45;color:var(--text);overflow-wrap:anywhere}
+@media(max-width:540px){.case-facts{grid-template-columns:1fr;gap:6px}.case-facts>div{padding:9px 11px;flex-direction:row;align-items:baseline;gap:12px}.case-facts b{flex:0 0 6.25rem}.hero-evidence{margin-top:15px}.hero-evidence li{font-size:.7rem}}
