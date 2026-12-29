@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#070a10">
-  <title>Chirag Puthran | Data Engineer &amp; Developer</title>
+  <title>Chirag Puthran | Data Engineer · PySpark, SQL &amp; AWS</title>
   <meta name="description" content="Chirag Puthran, a data engineer in Mumbai building AWS lakehouses, PySpark pipelines and interactive tools like QueryDeck. Explore the code, demos and project results.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070a10'/%3E%3Cpath d='M6 8l8 8-8 8m10 0h10' stroke='%234af5c8' fill='none' stroke-width='3'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..800&amp;family=IBM+Plex+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500..700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="portfolio.css?v=5">
+  <link rel="stylesheet" href="portfolio.css?v=6">
   <script src="flow.js?v=3" defer></script>
 </head>
 <body id="home">
@@ -68,10 +68,11 @@
       <div class="intro">
         <div class="role"><svg class="i terminal" aria-hidden="true"><use href="#icon-terminal"/></svg> Data Engineer</div>
         <h1>Chirag<br>Puthran<span class="cursor" aria-hidden="true">_</span></h1>
-        <p>I build data pipelines on AWS and Databricks, and tools like <a href="#querydeck">QueryDeck</a> for data engineers.</p>
+        <p>Associate Data Engineer at Innatus IT Solutions. I build reliable batch pipelines with PySpark, SQL and AWS Glue, from raw S3 data to analytics-ready Delta tables.</p>
+        <ul class="hero-evidence" aria-label="Professional focus"><li>PySpark &amp; SQL</li><li>AWS lakehouses</li><li>ETL &amp; data quality</li></ul>
         <div class="actions">
-          <a class="btn primary" href="#projects"><svg class="i folder" aria-hidden="true"><use href="#icon-folder"/></svg> View projects</a>
-          <a class="btn" href="#contact"><svg class="i mail" aria-hidden="true"><use href="#icon-mail"/></svg> Get in touch</a>
+          <a class="btn primary" href="#work"><svg class="i folder" aria-hidden="true"><use href="#icon-folder"/></svg> View engineering work</a>
+          <a class="btn" href="./chiragresume.pdf" download="Chirag_Puthran_Resume.pdf"><svg class="i download" aria-hidden="true"><use href="#icon-download"/></svg> Download résumé</a>
         </div>
       </div>
       <div class="visual" id="visual">
@@ -136,17 +137,19 @@ batch = spark.read.json(raw_path)</pre>
 
   <section class="wrap block" id="work">
     <div class="section-title"><h2>Professional work</h2></div>
+    <p class="section-context">Selected work from my data engineering and technology operations roles. Public code below is a reference implementation where applicable.</p>
     <div class="work-grid">
       <article class="work-card lake">
         <div class="work-content">
           <strong class="source">Innatus IT Solutions</strong>
           <h3>AWS data lakehouse</h3>
-          <p>I designed three S3 layers for raw events, curated Delta tables and reporting data. I partitioned the data by date and cached the PySpark results that multiple outputs shared.</p>
+          <p>Designed a layered lakehouse for raw events, curated Delta tables and analytical outputs. My focus was reducing repeated transformations and unnecessary file reads.</p>
         </div>
         <div class="diagram" role="img" aria-label="S3 inputs flow through AWS Glue to Delta Lake tables and then to Athena reports">
           <span><svg class="i box" aria-hidden="true"><use href="#icon-box"/></svg>S3</span><i></i><span><svg class="i spark" aria-hidden="true"><use href="#icon-spark"/></svg>Glue</span><i></i><span><svg class="i layers" aria-hidden="true"><use href="#icon-layers"/></svg>Delta Lake</span><i></i><span><svg class="i bars" aria-hidden="true"><use href="#icon-bars"/></svg>Athena</span>
         </div>
         <div class="work-content bottom">
+          <div class="case-facts"><div><b>Design</b><span>Raw → curated → analytics</span></div><div><b>Optimization</b><span>Date partitions, cached shared results</span></div><div><b>Delivery</b><span>Athena and Redshift Spectrum</span></div></div>
           <details><summary>How I optimized the pipeline</summary>
             <p>Glue workflows coordinate the processing stages. Filtering on the partition date limits the files each job reads. Reusing the curated data avoids repeating transformations when writing tables for Athena and Redshift Spectrum.</p>
           </details>
@@ -163,6 +166,7 @@ batch = spark.read.json(raw_path)</pre>
           <span><svg class="i file" aria-hidden="true"><use href="#icon-file"/></svg>S3 files</span><i></i><span><svg class="i activity" aria-hidden="true"><use href="#icon-activity"/></svg>PySpark</span><i></i><span><svg class="i check" aria-hidden="true"><use href="#icon-check"/></svg>Checks</span><i></i><span><svg class="i db" aria-hidden="true"><use href="#icon-db"/></svg>RDS</span>
         </div>
         <div class="work-content bottom">
+          <div class="case-facts"><div><b>Inputs</b><span>Customer transaction files</span></div><div><b>Ownership</b><span>PySpark transforms and quality checks</span></div><div><b>Delivery</b><span>Curated MySQL reporting tables</span></div></div>
           <details><summary>What I owned</summary>
             <p>I implemented transformation rules and data quality checks, tuned processing jobs and documented the workflow. I also helped the team trace processing issues from incoming files to the tables used in reports.</p>
           </details>
@@ -174,18 +178,20 @@ batch = spark.read.json(raw_path)</pre>
 
   <section class="wrap block" id="projects">
     <div class="section-title"><h2>Projects</h2></div>
+    <p class="section-context">Hands-on builds with documented architecture, validation and interactive demos. Explore the repositories to see the implementation.</p>
     <div class="explorer">
       <nav class="files" aria-label="Project explorer">
         <a href="#querydeck" aria-current="true"><span class="file-icon"><svg class="i layers" aria-hidden="true"><use href="#icon-layers"/></svg></span><span>QueryDeck<small>Independent</small></span></a>
         <a href="#file-pipeline"><span class="file-icon"><svg class="i pipeline" aria-hidden="true"><use href="#icon-pipeline"/></svg></span><span>File-triggered ETL<small>Browse Jobs</small></span></a>
-        <a href="#ecommerce"><span class="file-icon"><svg class="i db" aria-hidden="true"><use href="#icon-db"/></svg></span><span>E-commerce lakehouse<small>Browse Jobs</small></span></a>
+        <a href="#ecommerce"><span class="file-icon"><svg class="i db" aria-hidden="true"><use href="#icon-db"/></svg></span><span>E-commerce lakehouse<small>Self-built · training context</small></span></a>
         <a href="#ridevista"><span class="file-icon"><svg class="i route" aria-hidden="true"><use href="#icon-route"/></svg></span><span>RideVista<small>College project</small></span></a>
       </nav>
       <div class="project-column">
         <article class="project" id="querydeck">
           <strong class="source">Independent project</strong>
           <h3>QueryDeck</h3>
-          <p>I built an interview practice app for data engineers. It runs Python and SQL in the browser, checks solutions against test cases and schedules weak topics for another round.</p>
+          <p>I built QueryDeck to make interview preparation hands-on. SQL and Python execute in isolated browser workers, solutions are checked against fixtures, and progress is saved locally for targeted practice.</p>
+          <div class="case-facts"><div><b>248</b><span>Interview questions</span></div><div><b>20</b><span>Technical topics</span></div><div><b>21</b><span>SQL and Python coding challenges</span></div></div>
           <div class="tags"><span>JavaScript</span><span>SQLite</span><span>Pyodide</span><span>Web Workers</span></div>
           <div class="actions">
             <a class="btn primary" href="https://codchirag.github.io/QueryDeck/"><svg class="i play" aria-hidden="true"><use href="#icon-play"/></svg> Open QueryDeck</a>
@@ -217,9 +223,10 @@ batch = spark.read.json(raw_path)</pre>
         </article>
 
         <article class="project" id="ecommerce">
-          <strong class="source">Browse Jobs · Data engineering training</strong>
+          <strong class="source">Self-built project · Data engineering training context</strong>
           <h3>E-commerce lakehouse</h3>
-          <p>I turned synthetic daily CSV files into reporting tables using PySpark, Delta Lake and Airflow. The pipeline supports MinIO locally and AWS S3 in the cloud. GitHub Actions runs the tests.</p>
+          <p>Built a reproducible batch pipeline from synthetic daily order drops to facts, dimensions and reporting aggregates. It uses typed schemas, idempotent Bronze loads, a data-quality gate and Airflow retries. MinIO supports local runs; paths are configurable for AWS S3.</p>
+          <div class="case-facts"><div><b>30,000</b><span>Orders in default synthetic workload (30 days × 1,000)</span></div><div><b>3</b><span>Bronze, Silver and Gold layers</span></div><div><b>CI</b><span>Automated tests and quality checks</span></div></div>
           <div class="tags"><span>Delta Lake</span><span>Airflow</span><span>Athena</span><span>Docker</span></div>
           <div class="actions"><a class="btn primary" href="https://github.com/codChirag/ecommerce-lakehouse"><svg class="i github" aria-hidden="true"><use href="#icon-github"/></svg> Source code</a></div>
           <div class="demo">
@@ -235,7 +242,7 @@ batch = spark.read.json(raw_path)</pre>
         <article class="project" id="ridevista">
           <strong class="source">College project · Independent development</strong>
           <h3>RideVista</h3>
-          <p>I built a ride-hailing prototype with separate rider and driver views, vehicle-based pricing and route maps. The static demo keeps both views in sync across tabs in the same browser.</p>
+          <p>Built a college ride-hailing prototype to demonstrate rider and driver workflows, vehicle-based pricing and route maps. The public demo simulates trip state across same-browser tabs; a production backend would require shared persistent storage.</p>
           <div class="tags"><span>JavaScript</span><span>Google Maps</span><span>Leaflet</span><span>GitHub Pages</span></div>
           <div class="actions">
             <a class="btn primary" href="https://codchirag.github.io/RideVista/"><svg class="i play" aria-hidden="true"><use href="#icon-play"/></svg> Open RideVista</a>
